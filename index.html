@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Cloud</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="game-shell">
+    <div class="game-header">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        LITTLE CLOUD
+      </div>
+      <div class="game-tag">A tiny sky adventure</div>
+    </div>
+
+    <div class="game-frame">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+    <div class="screen-overlay" id="overlay">
+  <div class="overlay-card">
+    <div class="mini-cloud">☁</div>
+    <p class="eyebrow">Маленькое приключение в небе</p>
+    <h1 id="overlayTitle">Маленькое облачко</h1>
+    <p id="overlayText">
+      Собери потерянные звёздочки<br>
+      и найди дорогу домой.
+    </p>
+    <button id="startButton">НАЧАТЬ ПРИКЛЮЧЕНИЕ</button>
+    <p class="controls-hint">← → ДВИЖЕНИЕ · ПРОБЕЛ — ПРЫЖОК</p>
+  </div>
+</div>
+</div>
+
+<div class="game-footer">
+  <div class="hud">
+    <div class="hud-item stars-item">
+      <span class="hud-label">ЗВЁЗДЫ</span>
+      <span class="hud-value" id="starCount">0 / 8</span>
+    </div>
+
+    <div class="hud-item world-item">
+      <span class="hud-label">МИР</span>
+      <span class="hud-value world-name">ОБЛАЧНЫЙ ОСТРОВ</span>
+    </div>
+  </div>
+
+  <div class="mobile-controls">
+    <button class="control-btn" id="leftButton">←</button>
+    <button class="control-btn" id="rightButton">→</button>
+    <button class="control-btn jump-btn" id="jumpButton">↑</button>
+  </div>
+
+  <div class="footer-note">СОБИРАЙ ЗВЁЗДЫ · ДОБЕРИСЬ ДО ФИНИША</div>
+</div>
+</div>
+</div>
+  <script src="./script.js"></script>
+</body>
+</html>
